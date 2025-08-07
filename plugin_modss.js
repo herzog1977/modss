@@ -611,7 +611,7 @@
       Pub.network.timeout(10000);
       var check = function check (ok) {
         Pub.network["native"](Protocol() + u, function (t) {
-          if(name && !call) item2.removeClass('active error wait').addClass('active');
+          if(name && !call) item.removeClass('active error wait').addClass('active');
           if(call) {
             if(name && !Modss.jack[name].check) Modss.jack[name].check = true;
             if(name && !Modss.jack[name].ok) Modss.jack[name].ok = true;
@@ -620,7 +620,7 @@
         }, function (a, c) {
           console.error('Request', 'parser error - ', Protocol() + u);
           Lampa.Noty.show(Pub.network.errorDecode(a, c) + ' - ' + url);
-          if(name && !call) item2.removeClass('active error wait').addClass('error');
+          if(name && !call) item.removeClass('active error wait').addClass('error');
           if(call) {
             if(ok && name && !Modss.jack[name].check) Modss.jack[name].check = true;
             if(ok && name && !Modss.jack[name].ok) Modss.jack[name].ok = false;
